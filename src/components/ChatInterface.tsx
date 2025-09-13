@@ -67,13 +67,18 @@ export const ChatInterface = () => {
   };
 
   return (
-    <Card className="h-[600px] flex flex-col bg-card shadow-chat">
-      <div className="p-4 border-b border-border bg-primary-gradient text-primary-foreground rounded-t-lg">
-        <div className="flex items-center gap-2">
-          <Bot className="h-5 w-5" />
-          <h3 className="font-semibold">Campus AI Assistant</h3>
+    <Card className="h-[600px] flex flex-col bg-card shadow-glow hover:shadow-colorful transition-all duration-500 border-2 border-primary/20">
+      <div className="p-6 border-b border-border bg-campus-gradient text-primary-foreground rounded-t-lg relative overflow-hidden">
+        <div className="absolute inset-0 bg-rainbow-gradient opacity-20 animate-pulse"></div>
+        <div className="flex items-center gap-3 relative z-10">
+          <div className="p-2 bg-white/20 rounded-full animate-pulse">
+            <Bot className="h-6 w-6" />
+          </div>
+          <div>
+            <h3 className="font-bold text-lg">Campus AI Assistant</h3>
+            <p className="text-sm opacity-90">Get instant help with campus information</p>
+          </div>
         </div>
-        <p className="text-sm opacity-90 mt-1">Get instant help with campus information</p>
       </div>
 
       <ScrollArea className="flex-1 p-4">

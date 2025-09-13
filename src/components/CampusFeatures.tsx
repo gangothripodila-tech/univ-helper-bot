@@ -41,29 +41,37 @@ const features = [
 ];
 
 export const CampusFeatures = () => {
+  const gradients = ['bg-primary-gradient', 'bg-secondary-gradient', 'bg-accent-gradient', 'bg-campus-gradient', 'bg-rainbow-gradient', 'bg-hero-gradient'];
+  const shadows = ['shadow-button', 'shadow-glow', 'shadow-colorful', 'shadow-campus', 'shadow-chat', 'shadow-glow'];
+
   return (
-    <section className="py-12 bg-accent/30">
-      <div className="max-w-6xl mx-auto px-4">
-        <div className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-foreground mb-4">
+    <section className="py-16 bg-gradient-to-br from-accent/20 via-secondary/10 to-primary/15 relative overflow-hidden">
+      {/* Animated background elements */}
+      <div className="absolute inset-0 bg-rainbow-gradient opacity-5 animate-pulse"></div>
+      
+      <div className="max-w-6xl mx-auto px-4 relative z-10">
+        <div className="text-center mb-12">
+          <h2 className="text-4xl font-bold bg-campus-gradient bg-clip-text text-transparent mb-6">
             What can I help you with?
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             I'm here to assist with all your campus information needs. Just ask me about any of these services:
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, index) => (
-            <Card key={index} className="hover:shadow-campus transition-all duration-300 hover:-translate-y-1">
-              <CardHeader>
-                <div className="flex items-center gap-3">
-                  <feature.icon className={`h-8 w-8 ${feature.color}`} />
-                  <CardTitle className="text-lg">{feature.title}</CardTitle>
+            <Card key={index} className={`group ${shadows[index]} hover:shadow-glow transition-all duration-500 hover:-translate-y-3 hover:scale-105 border-2 hover:border-primary/50 bg-card/80 backdrop-blur-sm`}>
+              <CardHeader className="pb-4">
+                <div className="flex items-center gap-4">
+                  <div className={`p-3 ${gradients[index]} rounded-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
+                    <feature.icon className="h-7 w-7 text-white" />
+                  </div>
+                  <CardTitle className="text-xl group-hover:text-primary transition-colors duration-300">{feature.title}</CardTitle>
                 </div>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-base">
+                <CardDescription className="text-base leading-relaxed group-hover:text-foreground transition-colors duration-300">
                   {feature.description}
                 </CardDescription>
               </CardContent>

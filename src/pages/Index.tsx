@@ -35,11 +35,11 @@ const Index = () => {
             and administrative procedures. Your personal campus guide, available 24/7.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button 
               onClick={scrollToChat}
               size="lg" 
-              className="bg-white text-primary hover:bg-white/90 shadow-button text-lg px-8 py-4"
+              className="bg-white text-primary hover:bg-white/90 shadow-glow hover:shadow-button hover:scale-105 transition-all duration-300 text-lg px-10 py-5 font-semibold"
             >
               <MessageCircle className="mr-2 h-5 w-5" />
               Start Chatting
@@ -47,7 +47,7 @@ const Index = () => {
             <Button 
               variant="outline" 
               size="lg"
-              className="border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4"
+              className="border-2 border-white text-white hover:bg-white hover:text-primary hover:scale-105 transition-all duration-300 text-lg px-10 py-5 font-semibold shadow-lg hover:shadow-glow"
             >
               Learn More
             </Button>

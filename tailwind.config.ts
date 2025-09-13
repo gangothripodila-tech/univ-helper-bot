@@ -23,10 +23,12 @@ export default {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
           hover: "hsl(var(--primary-hover))",
+          glow: "hsl(var(--primary-glow))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",
+          glow: "hsl(var(--secondary-glow))",
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",
@@ -39,6 +41,7 @@ export default {
         accent: {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
+          glow: "hsl(var(--accent-glow))",
         },
         popover: {
           DEFAULT: "hsl(var(--popover))",
@@ -61,11 +64,16 @@ export default {
         "campus-gradient": "var(--gradient-campus)",
         "hero-gradient": "var(--gradient-hero)",
         "primary-gradient": "var(--gradient-primary)",
+        "secondary-gradient": "var(--gradient-secondary)",
+        "accent-gradient": "var(--gradient-accent)",
+        "rainbow-gradient": "var(--gradient-rainbow)",
       },
       boxShadow: {
         "campus": "var(--shadow-campus)",
         "chat": "var(--shadow-chat)",
         "button": "var(--shadow-button)",
+        "glow": "var(--shadow-glow)",
+        "colorful": "var(--shadow-colorful)",
       },
       borderRadius: {
         lg: "var(--radius)",
