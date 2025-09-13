@@ -22,6 +22,7 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          hover: "hsl(var(--primary-hover))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -57,6 +58,14 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "campus-gradient": "var(--gradient-campus)",
+        "hero-gradient": "var(--gradient-hero)",
+        "primary-gradient": "var(--gradient-primary)",
+      },
+      boxShadow: {
+        "campus": "var(--shadow-campus)",
+        "chat": "var(--shadow-chat)",
+        "button": "var(--shadow-button)",
       },
       borderRadius: {
         lg: "var(--radius)",
