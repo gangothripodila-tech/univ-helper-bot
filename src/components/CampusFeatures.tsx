@@ -6,42 +6,47 @@ const features = [
     icon: Calendar,
     title: "Class Schedules",
     description: "Get your daily schedule, room locations, and upcoming assignments",
-    color: "text-blue-600"
+    iconColor: "text-primary",
+    bgColor: "bg-primary"
   },
   {
     icon: MapPin,
     title: "Campus Facilities",
     description: "Find buildings, study spaces, labs, and campus amenities",
-    color: "text-green-600"
+    iconColor: "text-secondary",
+    bgColor: "bg-secondary"
   },
   {
     icon: Utensils,
     title: "Dining Services",
     description: "Check menu items, hours, and special dietary options",
-    color: "text-orange-600"
+    iconColor: "text-orange-500",
+    bgColor: "bg-orange-500"
   },
   {
     icon: BookOpen,
     title: "Library Services",
     description: "Search catalogs, reserve study rooms, and check availability",
-    color: "text-purple-600"
+    iconColor: "text-accent",
+    bgColor: "bg-accent"
   },
   {
     icon: Users,
     title: "Student Services",
     description: "Access academic advising, counseling, and career services",
-    color: "text-indigo-600"
+    iconColor: "text-emerald-500",
+    bgColor: "bg-emerald-500"
   },
   {
     icon: Settings,
     title: "Administrative",
     description: "Handle registration, financial aid, and student records",
-    color: "text-gray-600"
+    iconColor: "text-slate-600",
+    bgColor: "bg-slate-600"
   }
 ];
 
 export const CampusFeatures = () => {
-  const gradients = ['bg-primary-gradient', 'bg-secondary-gradient', 'bg-accent-gradient', 'bg-campus-gradient', 'bg-rainbow-gradient', 'bg-hero-gradient'];
   const shadows = ['shadow-button', 'shadow-glow', 'shadow-colorful', 'shadow-campus', 'shadow-chat', 'shadow-glow'];
 
   return (
@@ -64,7 +69,7 @@ export const CampusFeatures = () => {
             <Card key={index} className={`group ${shadows[index]} hover:shadow-glow transition-all duration-500 hover:-translate-y-3 hover:scale-105 border-2 hover:border-primary/50 bg-card/80 backdrop-blur-sm`}>
               <CardHeader className="pb-4">
                 <div className="flex items-center gap-4">
-                  <div className={`p-3 ${gradients[index]} rounded-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
+                  <div className={`p-3 ${feature.bgColor} rounded-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
                     <feature.icon className="h-7 w-7 text-white" />
                   </div>
                   <CardTitle className="text-xl group-hover:text-primary transition-colors duration-300">{feature.title}</CardTitle>
