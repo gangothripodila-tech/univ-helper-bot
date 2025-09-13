@@ -26,7 +26,7 @@ const Index = () => {
           <div className="flex items-center justify-center gap-3 mb-6">
             <GraduationCap className="h-12 w-12" />
             <h1 className="text-5xl md:text-6xl font-bold">
-              Campus AI Assistant
+              Campus <span className="bg-accent/90 px-4 py-2 rounded-xl shadow-colorful">AI Assistant</span>
             </h1>
           </div>
           
